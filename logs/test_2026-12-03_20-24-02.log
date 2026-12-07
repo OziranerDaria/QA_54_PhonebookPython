@@ -1,0 +1,238 @@
+2026-12-03 20:24:02,785-INFO-conftest-Start browser
+2026-12-03 20:24:02,952-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:63126
+2026-12-03 20:24:03,955-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session HTTP/1.1" 200 0
+2026-12-03 20:24:03,956-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/timeouts HTTP/1.1" 200 0
+2026-12-03 20:24:04,295-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/window/maximize HTTP/1.1" 200 0
+2026-12-03 20:24:04,738-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/url HTTP/1.1" 200 0
+2026-12-03 20:24:04,745-INFO-tests.test_login-test_valid_login_success
+2026-12-03 20:24:04,748-INFO-pages.login_page-Opening Login form
+2026-12-03 20:24:04,748-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-03 20:24:04,749-INFO-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,763-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element HTTP/1.1" 200 0
+2026-12-03 20:24:04,764-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="2720b8664a8b0f8692dc640817e4c13e", element="f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.6")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,806-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element/f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.6/click HTTP/1.1" 200 0
+2026-12-03 20:24:04,807-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-12-03 20:24:04,807-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,813-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element HTTP/1.1" 200 0
+2026-12-03 20:24:04,813-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="2720b8664a8b0f8692dc640817e4c13e", element="f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,829-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element/f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.8/clear HTTP/1.1" 200 0
+2026-12-03 20:24:04,829-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,832-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element HTTP/1.1" 200 0
+2026-12-03 20:24:04,832-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="2720b8664a8b0f8692dc640817e4c13e", element="f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,937-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element/f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.8/value HTTP/1.1" 200 0
+2026-12-03 20:24:04,937-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-03 20:24:04,937-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,942-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element HTTP/1.1" 200 0
+2026-12-03 20:24:04,943-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="2720b8664a8b0f8692dc640817e4c13e", element="f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,951-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element/f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.11/clear HTTP/1.1" 200 0
+2026-12-03 20:24:04,951-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,954-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element HTTP/1.1" 200 0
+2026-12-03 20:24:04,954-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="2720b8664a8b0f8692dc640817e4c13e", element="f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:04,973-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element/f.70C3930E87E3BCDC014394B544719309.d.B224EC80F70BECA9D7FD58CF93CC5CDD.e.11/value HTTP/1.1" 200 0
+2026-12-03 20:24:04,973-INFO-pages.base_page-Click on ('css selector', "button[name='ogin']")
+2026-12-03 20:24:04,973-INFO-utils.selenium_listener-Driver find: by=css selector, value=button[name='ogin'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:24,997-DEBUG-urllib3.connectionpool-http://localhost:63126 "POST /session/2720b8664a8b0f8692dc640817e4c13e/element HTTP/1.1" 404 0
+2026-12-03 20:24:24,998-ERROR-utils.selenium_listener-WebDriver exception: Message: no such element: Unable to locate element: {"method":"css selector","selector":"button[name='ogin']"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000102979744 chromedriver + 3086148
+1   chromedriver                        0x0000000102cd2f50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x0000000102d09760 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 368780
+3   chromedriver                        0x0000000102cb837c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+4   chromedriver                        0x0000000102d3bb34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+5   chromedriver                        0x0000000102cb837c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+6   chromedriver                        0x0000000102d01798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+7   chromedriver                        0x00000001029488c8 chromedriver + 2885832
+8   chromedriver                        0x000000010294bb90 chromedriver + 2898832
+9   chromedriver                        0x00000001029320c4 chromedriver + 2793668
+10  chromedriver                        0x000000010294c458 chromedriver + 2901080
+11  chromedriver                        0x0000000102925ca8 chromedriver + 2743464
+12  chromedriver                        0x0000000102967e34 chromedriver + 3014196
+13  chromedriver                        0x0000000102967f94 chromedriver + 3014548
+14  chromedriver                        0x00000001029793f4 chromedriver + 3085300
+15  libsystem_pthread.dylib             0x00000001810b0c54 _pthread_start + 132
+16  libsystem_pthread.dylib             0x00000001810abc18 thread_start + 4
+, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="2720b8664a8b0f8692dc640817e4c13e")>
+2026-12-03 20:24:25,049-ERROR-conftest-Test failed: tests/test_login.py::test_valid_login_success
+2026-12-03 20:24:25,184-DEBUG-urllib3.connectionpool-http://localhost:63126 "GET /session/2720b8664a8b0f8692dc640817e4c13e/screenshot HTTP/1.1" 200 0
+2026-12-03 20:24:25,185-INFO-conftest-Screenshot saved: /Users/daria/PycharmProjects/QA_54_PhonebookPython/screenshots/test_valid_login_success_2026-12-03_20-24-25.png
+2026-12-03 20:24:25,187-INFO-conftest-End browser
+2026-12-03 20:24:25,242-DEBUG-urllib3.connectionpool-http://localhost:63126 "DELETE /session/2720b8664a8b0f8692dc640817e4c13e HTTP/1.1" 200 0
+2026-12-03 20:24:25,290-INFO-conftest-Start browser
+2026-12-03 20:24:25,383-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:63138
+2026-12-03 20:24:25,995-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session HTTP/1.1" 200 0
+2026-12-03 20:24:25,996-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/timeouts HTTP/1.1" 200 0
+2026-12-03 20:24:26,334-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/window/maximize HTTP/1.1" 200 0
+2026-12-03 20:24:26,716-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/url HTTP/1.1" 200 0
+2026-12-03 20:24:26,722-INFO-tests.test_login-test_invalid_wrong_email
+2026-12-03 20:24:26,725-INFO-pages.login_page-Opening Login form
+2026-12-03 20:24:26,726-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-03 20:24:26,726-INFO-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,735-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element HTTP/1.1" 200 0
+2026-12-03 20:24:26,735-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="277b17053f95ff3cee4dd26771888c22", element="f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.6")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,764-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element/f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.6/click HTTP/1.1" 200 0
+2026-12-03 20:24:26,764-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuelgmail.com
+2026-12-03 20:24:26,765-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,769-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element HTTP/1.1" 200 0
+2026-12-03 20:24:26,769-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="277b17053f95ff3cee4dd26771888c22", element="f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,782-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element/f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.8/clear HTTP/1.1" 200 0
+2026-12-03 20:24:26,782-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,785-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element HTTP/1.1" 200 0
+2026-12-03 20:24:26,785-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="277b17053f95ff3cee4dd26771888c22", element="f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,870-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element/f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.8/value HTTP/1.1" 200 0
+2026-12-03 20:24:26,871-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-03 20:24:26,871-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,879-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element HTTP/1.1" 200 0
+2026-12-03 20:24:26,880-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="277b17053f95ff3cee4dd26771888c22", element="f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,889-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element/f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.11/clear HTTP/1.1" 200 0
+2026-12-03 20:24:26,889-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,892-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element HTTP/1.1" 200 0
+2026-12-03 20:24:26,892-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="277b17053f95ff3cee4dd26771888c22", element="f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:26,912-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element/f.0C297145AD08BBE0022DB1DB963FAF36.d.54C61D482C169210D7A61D3A15D5E8D9.e.11/value HTTP/1.1" 200 0
+2026-12-03 20:24:26,912-INFO-pages.base_page-Click on ('css selector', "button[name='ogin']")
+2026-12-03 20:24:26,912-INFO-utils.selenium_listener-Driver find: by=css selector, value=button[name='ogin'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:46,939-DEBUG-urllib3.connectionpool-http://localhost:63138 "POST /session/277b17053f95ff3cee4dd26771888c22/element HTTP/1.1" 404 0
+2026-12-03 20:24:46,940-ERROR-utils.selenium_listener-WebDriver exception: Message: no such element: Unable to locate element: {"method":"css selector","selector":"button[name='ogin']"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000104f21744 chromedriver + 3086148
+1   chromedriver                        0x000000010527af50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x00000001052b1760 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 368780
+3   chromedriver                        0x000000010526037c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+4   chromedriver                        0x00000001052e3b34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+5   chromedriver                        0x000000010526037c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+6   chromedriver                        0x00000001052a9798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+7   chromedriver                        0x0000000104ef08c8 chromedriver + 2885832
+8   chromedriver                        0x0000000104ef3b90 chromedriver + 2898832
+9   chromedriver                        0x0000000104eda0c4 chromedriver + 2793668
+10  chromedriver                        0x0000000104ef4458 chromedriver + 2901080
+11  chromedriver                        0x0000000104ecdca8 chromedriver + 2743464
+12  chromedriver                        0x0000000104f0fe34 chromedriver + 3014196
+13  chromedriver                        0x0000000104f0ff94 chromedriver + 3014548
+14  chromedriver                        0x0000000104f213f4 chromedriver + 3085300
+15  libsystem_pthread.dylib             0x00000001810b0c54 _pthread_start + 132
+16  libsystem_pthread.dylib             0x00000001810abc18 thread_start + 4
+, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="277b17053f95ff3cee4dd26771888c22")>
+2026-12-03 20:24:46,973-ERROR-conftest-Test failed: tests/test_login.py::test_with_wrong_email
+2026-12-03 20:24:47,140-DEBUG-urllib3.connectionpool-http://localhost:63138 "GET /session/277b17053f95ff3cee4dd26771888c22/screenshot HTTP/1.1" 200 0
+2026-12-03 20:24:47,141-INFO-conftest-Screenshot saved: /Users/daria/PycharmProjects/QA_54_PhonebookPython/screenshots/test_with_wrong_email_2026-12-03_20-24-46.png
+2026-12-03 20:24:47,142-INFO-conftest-End browser
+2026-12-03 20:24:47,198-DEBUG-urllib3.connectionpool-http://localhost:63138 "DELETE /session/277b17053f95ff3cee4dd26771888c22 HTTP/1.1" 200 0
+2026-12-03 20:24:47,240-INFO-conftest-Start browser
+2026-12-03 20:24:47,317-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:63150
+2026-12-03 20:24:47,899-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session HTTP/1.1" 200 0
+2026-12-03 20:24:47,901-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/timeouts HTTP/1.1" 200 0
+2026-12-03 20:24:48,234-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/window/maximize HTTP/1.1" 200 0
+2026-12-03 20:24:48,639-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/url HTTP/1.1" 200 0
+2026-12-03 20:24:48,643-INFO-pages.login_page-Opening Login form
+2026-12-03 20:24:48,647-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-03 20:24:48,647-INFO-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,652-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element HTTP/1.1" 200 0
+2026-12-03 20:24:48,654-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="74c066c0519747b4b82a3156b5f7e94b", element="f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.6")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,686-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element/f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.6/click HTTP/1.1" 200 0
+2026-12-03 20:24:48,687-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-12-03 20:24:48,687-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,693-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element HTTP/1.1" 200 0
+2026-12-03 20:24:48,693-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="74c066c0519747b4b82a3156b5f7e94b", element="f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,716-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element/f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.8/clear HTTP/1.1" 200 0
+2026-12-03 20:24:48,716-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,718-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element HTTP/1.1" 200 0
+2026-12-03 20:24:48,719-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="74c066c0519747b4b82a3156b5f7e94b", element="f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,817-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element/f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.8/value HTTP/1.1" 200 0
+2026-12-03 20:24:48,818-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345
+2026-12-03 20:24:48,818-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,844-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element HTTP/1.1" 200 0
+2026-12-03 20:24:48,844-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="74c066c0519747b4b82a3156b5f7e94b", element="f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,853-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element/f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.11/clear HTTP/1.1" 200 0
+2026-12-03 20:24:48,853-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,856-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element HTTP/1.1" 200 0
+2026-12-03 20:24:48,856-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="74c066c0519747b4b82a3156b5f7e94b", element="f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:24:48,875-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element/f.225B1BBB0845112555A9CEA99A2AC508.d.70C229F8C1AEDB53CEB3D89144EADB04.e.11/value HTTP/1.1" 200 0
+2026-12-03 20:24:48,875-INFO-pages.base_page-Click on ('css selector', "button[name='ogin']")
+2026-12-03 20:24:48,875-INFO-utils.selenium_listener-Driver find: by=css selector, value=button[name='ogin'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:25:08,882-DEBUG-urllib3.connectionpool-http://localhost:63150 "POST /session/74c066c0519747b4b82a3156b5f7e94b/element HTTP/1.1" 404 0
+2026-12-03 20:25:08,885-ERROR-utils.selenium_listener-WebDriver exception: Message: no such element: Unable to locate element: {"method":"css selector","selector":"button[name='ogin']"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000102701744 chromedriver + 3086148
+1   chromedriver                        0x0000000102a5af50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x0000000102a91760 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 368780
+3   chromedriver                        0x0000000102a4037c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+4   chromedriver                        0x0000000102ac3b34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+5   chromedriver                        0x0000000102a4037c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+6   chromedriver                        0x0000000102a89798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+7   chromedriver                        0x00000001026d08c8 chromedriver + 2885832
+8   chromedriver                        0x00000001026d3b90 chromedriver + 2898832
+9   chromedriver                        0x00000001026ba0c4 chromedriver + 2793668
+10  chromedriver                        0x00000001026d4458 chromedriver + 2901080
+11  chromedriver                        0x00000001026adca8 chromedriver + 2743464
+12  chromedriver                        0x00000001026efe34 chromedriver + 3014196
+13  chromedriver                        0x00000001026eff94 chromedriver + 3014548
+14  chromedriver                        0x00000001027013f4 chromedriver + 3085300
+15  libsystem_pthread.dylib             0x00000001810b0c54 _pthread_start + 132
+16  libsystem_pthread.dylib             0x00000001810abc18 thread_start + 4
+, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="74c066c0519747b4b82a3156b5f7e94b")>
+2026-12-03 20:25:08,915-ERROR-conftest-Test failed: tests/test_login.py::test_with_valid_email_and_invalid_password
+2026-12-03 20:25:09,044-DEBUG-urllib3.connectionpool-http://localhost:63150 "GET /session/74c066c0519747b4b82a3156b5f7e94b/screenshot HTTP/1.1" 200 0
+2026-12-03 20:25:09,045-INFO-conftest-Screenshot saved: /Users/daria/PycharmProjects/QA_54_PhonebookPython/screenshots/test_with_valid_email_and_invalid_password_2026-12-03_20-25-08.png
+2026-12-03 20:25:09,046-INFO-conftest-End browser
+2026-12-03 20:25:09,098-DEBUG-urllib3.connectionpool-http://localhost:63150 "DELETE /session/74c066c0519747b4b82a3156b5f7e94b HTTP/1.1" 200 0
+2026-12-03 20:25:09,140-INFO-conftest-Start browser
+2026-12-03 20:25:09,231-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:63160
+2026-12-03 20:25:09,845-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session HTTP/1.1" 200 0
+2026-12-03 20:25:09,846-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/timeouts HTTP/1.1" 200 0
+2026-12-03 20:25:10,191-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/window/maximize HTTP/1.1" 200 0
+2026-12-03 20:25:10,592-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/url HTTP/1.1" 200 0
+2026-12-03 20:25:10,596-INFO-pages.login_page-Opening Login form
+2026-12-03 20:25:10,600-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-03 20:25:10,600-INFO-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,605-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element HTTP/1.1" 200 0
+2026-12-03 20:25:10,609-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="23ddca2e269a59bfcb95b53712a64eed", element="f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.6")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,644-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element/f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.6/click HTTP/1.1" 200 0
+2026-12-03 20:25:10,644-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel987@gmail.com
+2026-12-03 20:25:10,644-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,657-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element HTTP/1.1" 200 0
+2026-12-03 20:25:10,658-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="23ddca2e269a59bfcb95b53712a64eed", element="f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,674-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element/f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.8/clear HTTP/1.1" 200 0
+2026-12-03 20:25:10,674-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,678-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element HTTP/1.1" 200 0
+2026-12-03 20:25:10,678-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="23ddca2e269a59bfcb95b53712a64eed", element="f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,769-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element/f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.8/value HTTP/1.1" 200 0
+2026-12-03 20:25:10,769-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-03 20:25:10,769-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,775-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element HTTP/1.1" 200 0
+2026-12-03 20:25:10,776-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="23ddca2e269a59bfcb95b53712a64eed", element="f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,786-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element/f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.11/clear HTTP/1.1" 200 0
+2026-12-03 20:25:10,786-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,789-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element HTTP/1.1" 200 0
+2026-12-03 20:25:10,789-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="23ddca2e269a59bfcb95b53712a64eed", element="f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:10,807-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element/f.B795D30AF9E715866CD7214F1E1BE710.d.BB4B14798CA75AC3B1C73485668B6C4A.e.11/value HTTP/1.1" 200 0
+2026-12-03 20:25:10,807-INFO-pages.base_page-Click on ('css selector', "button[name='ogin']")
+2026-12-03 20:25:10,807-INFO-utils.selenium_listener-Driver find: by=css selector, value=button[name='ogin'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:30,846-DEBUG-urllib3.connectionpool-http://localhost:63160 "POST /session/23ddca2e269a59bfcb95b53712a64eed/element HTTP/1.1" 404 0
+2026-12-03 20:25:30,847-ERROR-utils.selenium_listener-WebDriver exception: Message: no such element: Unable to locate element: {"method":"css selector","selector":"button[name='ogin']"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000100dd9744 chromedriver + 3086148
+1   chromedriver                        0x0000000101132f50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x0000000101169760 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 368780
+3   chromedriver                        0x000000010111837c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+4   chromedriver                        0x000000010119bb34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+5   chromedriver                        0x000000010111837c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+6   chromedriver                        0x0000000101161798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+7   chromedriver                        0x0000000100da88c8 chromedriver + 2885832
+8   chromedriver                        0x0000000100dabb90 chromedriver + 2898832
+9   chromedriver                        0x0000000100d920c4 chromedriver + 2793668
+10  chromedriver                        0x0000000100dac458 chromedriver + 2901080
+11  chromedriver                        0x0000000100d85ca8 chromedriver + 2743464
+12  chromedriver                        0x0000000100dc7e34 chromedriver + 3014196
+13  chromedriver                        0x0000000100dc7f94 chromedriver + 3014548
+14  chromedriver                        0x0000000100dd93f4 chromedriver + 3085300
+15  libsystem_pthread.dylib             0x00000001810b0c54 _pthread_start + 132
+16  libsystem_pthread.dylib             0x00000001810abc18 thread_start + 4
+, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="23ddca2e269a59bfcb95b53712a64eed")>
+2026-12-03 20:25:30,878-ERROR-conftest-Test failed: tests/test_login.py::test_login_unregistered_user
+2026-12-03 20:25:30,996-DEBUG-urllib3.connectionpool-http://localhost:63160 "GET /session/23ddca2e269a59bfcb95b53712a64eed/screenshot HTTP/1.1" 200 0
+2026-12-03 20:25:30,997-INFO-conftest-Screenshot saved: /Users/daria/PycharmProjects/QA_54_PhonebookPython/screenshots/test_login_unregistered_user_2026-12-03_20-25-30.png
+2026-12-03 20:25:30,998-INFO-conftest-End browser
+2026-12-03 20:25:31,054-DEBUG-urllib3.connectionpool-http://localhost:63160 "DELETE /session/23ddca2e269a59bfcb95b53712a64eed HTTP/1.1" 200 0

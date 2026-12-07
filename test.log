@@ -1,0 +1,241 @@
+2026-11-23 20:55:51,898 - conftest - INFO - Start browser
+2026-11-23 20:55:53,462 - pages.login_page - INFO - Opening Login form
+2026-11-23 20:55:53,465 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-23 20:55:53,513 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-23 20:55:53,631 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-23 20:55:53,669 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-23 20:55:53,696 - tests.test_edit_contact - INFO - test_edit_contact_phone_field
+2026-11-23 20:55:53,697 - pages.add_contact_page - INFO - Creating contact: 05926251504
+2026-11-23 20:55:53,697 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-23 20:55:54,461 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with John
+2026-11-23 20:55:54,497 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Potter
+2026-11-23 20:55:54,526 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05926251504
+2026-11-23 20:55:54,555 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with udelgado@example.com
+2026-11-23 20:55:54,587 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 151 Cory Prairie Apt. 391
+2026-11-23 20:55:54,623 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Foreign Republican.
+2026-11-23 20:55:54,656 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-23 20:55:54,679 - pages.contacts_page - INFO - Opening contact details card: 05926251504
+2026-11-23 20:55:54,679 - pages.base_page - INFO - Click on ('xpath', "//h3[contains(text(), '05926251504')]")
+2026-11-23 20:55:55,211 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 20:55:55,211 - pages.base_page - INFO - Click on ('xpath', "//button[text()='Edit']")
+2026-11-23 20:55:55,237 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05022259431
+2026-11-23 20:55:55,281 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 20:55:55,281 - pages.base_page - INFO - Click on ('xpath', "//button[text()='Save']")
+2026-11-23 20:55:56,328 - conftest - INFO - End browser
+2026-11-23 20:56:29,254 - conftest - INFO - Start browser
+2026-11-23 20:56:30,705 - pages.login_page - INFO - Opening Login form
+2026-11-23 20:56:30,707 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-23 20:56:30,748 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-23 20:56:30,868 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-23 20:56:30,904 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-23 20:56:30,930 - tests.test_edit_contact - INFO - test_edit_contact_phone_field
+2026-11-23 20:56:30,931 - pages.add_contact_page - INFO - Creating contact: 05807921893
+2026-11-23 20:56:30,931 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-23 20:56:31,707 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Dawn
+2026-11-23 20:56:31,744 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Jacobs
+2026-11-23 20:56:31,773 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05807921893
+2026-11-23 20:56:31,803 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with jameshernandez@example.net
+2026-11-23 20:56:31,837 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 72764 Espinoza Mountain Suite 086
+2026-11-23 20:56:31,876 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Fill.
+2026-11-23 20:56:31,905 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-23 20:56:31,928 - pages.contacts_page - INFO - Opening contact details card: 05807921893
+2026-11-23 20:56:31,928 - pages.base_page - INFO - Click on ('xpath', "//h3[contains(text(), '05807921893')]")
+2026-11-23 20:56:32,466 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 20:56:32,467 - pages.base_page - INFO - Click on ('xpath', "//button[text()='Edit']")
+2026-11-23 20:56:32,495 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05006742058
+2026-11-23 20:56:32,540 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 20:56:32,540 - pages.base_page - INFO - Click on ('xpath', "//button[text()='Save']")
+2026-11-23 20:56:33,592 - conftest - INFO - End browser
+2026-11-24 19:27:20,272 - conftest - INFO - Start browser
+2026-11-24 19:27:30,126 - pages.login_page - INFO - Opening Login form
+2026-11-24 19:27:30,126 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-24 19:27:30,164 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-24 19:27:30,262 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-24 19:27:30,310 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-24 19:27:30,337 - pages.base_page - INFO - Click on ('css selector', "[href='/contacts']")
+2026-11-24 19:27:32,172 - tests.test_remove_contact - INFO - test_remove_contact
+2026-11-24 19:27:32,172 - pages.base_page - INFO - Click on ('css selector', "[href='/contacts']")
+2026-11-24 19:27:33,211 - tests.test_remove_contact - INFO - Contacts before delete: 3
+2026-11-24 19:27:33,244 - pages.contacts_page - INFO - Removing current contact
+2026-11-24 19:27:33,244 - pages.base_page - INFO - Click on ('xpath', "//button[.='Remove']")
+2026-11-24 19:27:34,280 - tests.test_remove_contact - INFO - Contacts after delete: 2
+2026-11-24 19:27:34,281 - conftest - INFO - End browser
+2026-11-26 18:44:51,740 - conftest - INFO - Start browser
+2026-11-26 18:44:54,200 - pages.login_page - INFO - Opening Login form
+2026-11-26 18:44:54,203 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 18:44:54,261 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 18:44:54,395 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 18:44:54,436 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 18:44:54,469 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 18:44:54,469 - pages.add_contact_page - INFO - Creating contact: 05335675191
+2026-11-26 18:44:54,470 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 18:44:55,251 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Troy
+2026-11-26 18:44:55,290 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Wilson
+2026-11-26 18:44:55,319 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05335675191
+2026-11-26 18:44:55,351 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_675191@gm
+2026-11-26 18:44:55,384 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 108 Garcia Stream Suite 946
+Duncanchester, VT 76586
+2026-11-26 18:44:55,427 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Road product.
+2026-11-26 18:44:55,458 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 18:44:56,004 - conftest - INFO - End browser
+2026-11-26 19:15:17,457 - conftest - INFO - Start browser
+2026-11-26 19:15:19,429 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:15:19,432 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:15:19,471 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:15:19,590 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:15:19,632 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:15:19,663 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:15:19,664 - pages.add_contact_page - INFO - Creating contact: 05114476364
+2026-11-26 19:15:19,664 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:15:20,484 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Rachel
+2026-11-26 19:15:20,524 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Duarte
+2026-11-26 19:15:20,556 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05114476364
+2026-11-26 19:15:20,587 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_439722@gm.com
+2026-11-26 19:15:20,621 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 858 Lewis Pines
+2026-11-26 19:15:20,656 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Out go customer instead.
+2026-11-26 19:15:20,688 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:15:21,231 - conftest - INFO - End browser
+2026-11-26 19:15:28,842 - conftest - INFO - Start browser
+2026-11-26 19:15:30,188 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:15:30,191 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:15:30,240 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:15:30,363 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:15:30,401 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:15:30,436 - conftest - INFO - End browser
+2026-11-26 19:19:28,097 - conftest - INFO - Start browser
+2026-11-26 19:19:29,567 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:19:29,567 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:19:29,607 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:19:29,730 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:19:29,772 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:19:29,801 - conftest - INFO - End browser
+2026-11-26 19:27:39,010 - conftest - INFO - Start browser
+2026-11-26 19:27:40,972 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:27:40,979 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:27:41,026 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:27:41,155 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:27:41,198 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:27:41,226 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:27:41,227 - pages.add_contact_page - INFO - Creating contact: 05706924450
+2026-11-26 19:27:41,227 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:27:42,038 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Dorothy
+2026-11-26 19:27:42,079 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Griffin
+2026-11-26 19:27:42,109 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05706924450
+2026-11-26 19:27:42,140 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_404525@gm.com
+2026-11-26 19:27:42,172 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 3424 Cabrera Hollow Suite 500
+2026-11-26 19:27:42,208 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Land cup.
+2026-11-26 19:27:42,239 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:27:42,776 - conftest - INFO - End browser
+2026-11-26 19:27:42,872 - conftest - INFO - Start browser
+2026-11-26 19:27:44,207 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:27:44,211 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:27:44,253 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:27:44,363 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:27:44,405 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:27:44,433 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:27:44,434 - pages.add_contact_page - INFO - Creating contact: 
+2026-11-26 19:27:44,434 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:27:45,153 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Walter
+2026-11-26 19:27:45,190 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Douglas
+2026-11-26 19:27:45,220 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 
+2026-11-26 19:27:45,246 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_657819@gm.com
+2026-11-26 19:27:45,280 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 501 Anthony Lane
+2026-11-26 19:27:45,315 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Own data onto phone.
+2026-11-26 19:27:45,350 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:27:46,265 - conftest - INFO - End browser
+2026-11-26 19:28:13,767 - conftest - INFO - Start browser
+2026-11-26 19:28:15,170 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:28:15,170 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:28:15,219 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:28:15,344 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:28:15,380 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:28:15,408 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:28:15,409 - pages.add_contact_page - INFO - Creating contact: 05524605575
+2026-11-26 19:28:15,409 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:28:16,189 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Carolyn
+2026-11-26 19:28:16,230 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Rios
+2026-11-26 19:28:16,260 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05524605575
+2026-11-26 19:28:16,291 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_608606@gm.com
+2026-11-26 19:28:16,323 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 41138 Mary Center Apt. 039
+2026-11-26 19:28:16,360 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Treat imagine high act.
+2026-11-26 19:28:16,394 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:28:16,927 - conftest - INFO - End browser
+2026-11-26 19:28:17,021 - conftest - INFO - Start browser
+2026-11-26 19:28:18,368 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:28:18,371 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:28:18,407 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:28:18,529 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:28:18,568 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:28:18,595 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:28:18,596 - pages.add_contact_page - INFO - Creating contact: 
+2026-11-26 19:28:18,596 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:28:19,319 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Janet
+2026-11-26 19:28:19,362 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Taylor
+2026-11-26 19:28:19,392 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 
+2026-11-26 19:28:19,419 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_443911@gm.com
+2026-11-26 19:28:19,450 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 89119 Jimenez Ramp Apt. 955
+2026-11-26 19:28:19,488 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Maintain great but also rule.
+2026-11-26 19:28:19,523 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:28:20,437 - conftest - INFO - End browser
+2026-11-26 19:28:32,104 - conftest - INFO - Start browser
+2026-11-26 19:28:33,490 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:28:33,493 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:28:33,538 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:28:33,656 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:28:33,702 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:28:33,731 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:28:33,732 - pages.add_contact_page - INFO - Creating contact: 05495770036
+2026-11-26 19:28:33,732 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:28:34,513 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Sara
+2026-11-26 19:28:34,553 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Olsen
+2026-11-26 19:28:34,584 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05495770036
+2026-11-26 19:28:34,616 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_206286@gm.com
+2026-11-26 19:28:34,649 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 8304 Charles Mission
+2026-11-26 19:28:34,684 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Seek race middle.
+2026-11-26 19:28:34,717 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:28:35,257 - conftest - INFO - End browser
+2026-11-26 19:28:48,134 - conftest - INFO - Start browser
+2026-11-26 19:28:49,473 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:28:49,476 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:28:49,521 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:28:49,637 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:28:49,694 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:28:49,728 - conftest - INFO - End browser
+2026-11-26 19:29:01,808 - conftest - INFO - Start browser
+2026-11-26 19:29:03,152 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:29:03,164 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:29:03,209 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:29:03,332 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:29:03,368 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:29:03,402 - conftest - INFO - End browser
+2026-11-26 19:29:09,690 - conftest - INFO - Start browser
+2026-11-26 19:29:11,037 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:29:11,038 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:29:11,086 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:29:11,206 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:29:11,246 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:29:11,277 - conftest - INFO - End browser
+2026-11-26 19:34:19,200 - conftest - INFO - Start browser
+2026-11-26 19:34:22,363 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:34:22,368 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:34:22,444 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:34:22,726 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:34:22,766 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:34:22,810 - tests.test_add_contact - INFO - test_add_contact_success
+2026-11-26 19:34:22,811 - pages.add_contact_page - INFO - Creating contact: 05781062401
+2026-11-26 19:34:22,811 - pages.base_page - INFO - Click on ('css selector', "[href='/add']")
+2026-11-26 19:34:23,602 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Name']") with Jason
+2026-11-26 19:34:23,646 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Last Name']") with Green
+2026-11-26 19:34:23,680 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Phone']") with 05781062401
+2026-11-26 19:34:23,719 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='email']") with test_600155@gm.com
+2026-11-26 19:34:23,758 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='Address']") with 836 Marcus Ferry Suite 173
+2026-11-26 19:34:23,804 - pages.base_page - INFO - Fill ('css selector', "input[placeholder='description']") with Candidate main site culture.
+2026-11-26 19:34:23,893 - pages.base_page - INFO - Click on ('xpath', "//button[contains(., 'Save')]")
+2026-11-26 19:34:24,475 - conftest - INFO - End browser
+2026-11-26 19:34:33,033 - conftest - INFO - Start browser
+2026-11-26 19:34:34,689 - pages.login_page - INFO - Opening Login form
+2026-11-26 19:34:34,690 - pages.base_page - INFO - Click on ('css selector', "a[href='/login']")
+2026-11-26 19:34:34,829 - pages.base_page - INFO - Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-11-26 19:34:35,087 - pages.base_page - INFO - Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-11-26 19:34:35,127 - pages.base_page - INFO - Click on ('css selector', "button[name='login']")
+2026-11-26 19:34:35,162 - conftest - INFO - End browser
