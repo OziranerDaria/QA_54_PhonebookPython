@@ -1,0 +1,13 @@
+2026-12-03 20:29:10,731-INFO-conftest-Start browser
+2026-12-03 20:29:12,098-INFO-pages.login_page-Opening Login form
+2026-12-03 20:29:12,101-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-03 20:29:12,102-INFO-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="d94a55b1dd3bdf19ca6436963f72c120")>
+2026-12-03 20:29:12,144-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel987@gmail.com
+2026-12-03 20:29:12,144-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="d94a55b1dd3bdf19ca6436963f72c120")>
+2026-12-03 20:29:12,166-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="d94a55b1dd3bdf19ca6436963f72c120")>
+2026-12-03 20:29:12,254-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-03 20:29:12,254-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="d94a55b1dd3bdf19ca6436963f72c120")>
+2026-12-03 20:29:12,270-INFO-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="d94a55b1dd3bdf19ca6436963f72c120")>
+2026-12-03 20:29:12,290-INFO-pages.base_page-Click on ('css selector', "button[name='login']")
+2026-12-03 20:29:12,290-INFO-utils.selenium_listener-Driver find: by=css selector, value=button[name='login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="d94a55b1dd3bdf19ca6436963f72c120")>
+2026-12-03 20:29:13,367-INFO-conftest-End browser

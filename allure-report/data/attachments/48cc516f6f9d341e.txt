@@ -1,0 +1,41 @@
+[32mINFO    [0m conftest:conftest.py:25 Start browser
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:247 Starting new HTTP connection (1): localhost:63195
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/timeouts HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/window/maximize HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/url HTTP/1.1" 200 0
+[32mINFO    [0m tests.test_login:test_login.py:18 test_valid_login_success
+[32mINFO    [0m pages.login_page:login_page.py:21 Opening Login form
+[32mINFO    [0m pages.base_page:base_page.py:16 Click on ('css selector', "a[href='/login']")
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.selenium_listener:selenium_listener.py:14 Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="c772e1179f35cafc3dee53c27a342219", element="f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.6")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element/f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.6/click HTTP/1.1" 200 0
+[32mINFO    [0m pages.base_page:base_page.py:20 Fill ('css selector', "input[name='email']") with manuel@gmail.com
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.selenium_listener:selenium_listener.py:18 Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="c772e1179f35cafc3dee53c27a342219", element="f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element/f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.8/clear HTTP/1.1" 200 0
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.selenium_listener:selenium_listener.py:18 Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="c772e1179f35cafc3dee53c27a342219", element="f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element/f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.8/value HTTP/1.1" 200 0
+[32mINFO    [0m pages.base_page:base_page.py:20 Fill ('css selector', "input[name='password']") with Manuel12345$
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.selenium_listener:selenium_listener.py:18 Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="c772e1179f35cafc3dee53c27a342219", element="f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element/f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.11/clear HTTP/1.1" 200 0
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.selenium_listener:selenium_listener.py:18 Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="c772e1179f35cafc3dee53c27a342219", element="f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.11")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element/f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.11/value HTTP/1.1" 200 0
+[32mINFO    [0m pages.base_page:base_page.py:16 Click on ('css selector', "button[name='login']")
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=css selector, value=button[name='login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.selenium_listener:selenium_listener.py:14 Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="c772e1179f35cafc3dee53c27a342219", element="f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element/f.EA5CFFE830D80A7EF0DD38C4D2D337C7.d.5C707BA13B258A7D53260D4323AE26AF.e.12/click HTTP/1.1" 200 0
+[32mINFO    [0m utils.selenium_listener:selenium_listener.py:10 Driver find: by=xpath, value=//*[text()='Sign Out'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="c772e1179f35cafc3dee53c27a342219")>
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/element HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "POST /session/c772e1179f35cafc3dee53c27a342219/execute/sync HTTP/1.1" 200 0
+[32mINFO    [0m conftest:conftest.py:32 End browser
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:550 http://localhost:63195 "DELETE /session/c772e1179f35cafc3dee53c27a342219 HTTP/1.1" 200 0
